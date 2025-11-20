@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEGO Ho    me</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Card Hover Animation */
+    .card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border: 3px solid #ffd700;
+      border-radius: 12px;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Smooth Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Colorful Sections */
+    .section-bg {
+      background: linear-gradient(90deg, #ffdd00, #ff9900);
+      padding: 50px 0;
+    }
+
+    /* Footer */
+    .footer {
+      background: #222;
+      padding: 40px 0;
+      color: #fff;
+      text-align: center;
+      border-top: 4px solid #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <a class="navbar-brand fw-bold text-warning" href="index.html">LEGO WORLD</a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="new-arrivals.html">New Arrivals</a></li>
+      <li class="nav-item"><a class="nav-link" href="interest.html">Interest</a></li>
+      <li class="nav-item"><a class="nav-link" href="theme.html">Theme</a></li>
+      <li class="nav-item"><a class="nav-link" href="gift-finder.html">Gift Finder</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+<!-- HERO CAROUSEL -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://plus.unsplash.com/premium_photo-1701454736391-74ef2256eefa?q=80&w=735&auto=format&fit=crop" class="d-block w-100" style="height:90vh; object-fit:cover; filter:brightness(60%);">
+      <div class="carousel-caption d-flex flex-column h-100 justify-content-center">
+        <h1 class="fw-bold display-4">Welcome to LEGO World</h1>
+        <p class="lead">Build. Create. Imagine. Your LEGO journey begins here.</p>
+        <a href="new-arrivals.html" class="btn btn-warning btn-lg mt-3">Shop New Arrivals</a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?q=80&w=1000&auto=format&fit=crop" class="d-block w-100" style="height:90vh; object-fit:cover; filter:brightness(60%);">
+      <div class="carousel-caption d-flex flex-column h-100 justify-content-center">
+        <h1 class="fw-bold display-4">Discover New LEGO Themes</h1>
+        <a href="theme.html" class="btn btn-light btn-lg mt-3">Browse Themes</a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1585366119957-e9730b6d0f74?q=80&w=1000&auto=format&fit=crop" class="d-block w-100" style="height:90vh; object-fit:cover; filter:brightness(60%);">
+      <div class="carousel-caption d-flex flex-column h-100 justify-content-center">
+        <h1 class="fw-bold display-4">Bring Architecture to Life</h1>
+        <a href="architecture.html" class="btn btn-warning btn-lg mt-3">Explore Architecture Sets</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- FEATURED LEGO SETS -->
+<section class="section-bg">
+  <div class="container py-5">
+    <h2 class="text-center mb-4 fw-bold text-dark">Featured LEGO Sets</h2>
+
+    <div class="row g-4">
+
+      <!-- Image 1 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg">
+          <img src="https://images.unsplash.com/photo-1718318102694-152067a1b131?q=80&w=688&auto=format&fit=crop" class="card-img-top" />
+          <div class="card-body">
+            <h5 class="card-title">Epic Spaceship</h5>
+            <p class="card-text">Discover the galaxies with this stunning LEGO spaceship.</p>
+            <a href="theme.html" class="btn btn-dark w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 2 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg">
+          <img src="https://images.unsplash.com/photo-1734238728298-679dfdb17f86?q=80&w=687&auto=format&fit=crop" class="card-img-top" />
+          <div class="card-body">
+            <h5 class="card-title">City Construction</h5>
+            <p class="card-text">Build your dream LEGO city with creative blocks.</p>
+            <a href="interest.html" class="btn btn-dark w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 3 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg">
+          <img src="https://images.unsplash.com/photo-1718318102261-ad12784ab883?q=80&w=688&auto=format&fit=crop" class="card-img-top" />
+          <div class="card-body">
+            <h5 class="card-title">Architecture Build</h5>
+            <p class="card-text">Bring famous landmarks to life with LEGO Architecture.</p>
+            <a href="architecture.html" class="btn btn-dark w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- COLORFUL INFO SECTION -->
+<section class="py-5 text-center" style="background: linear-gradient(90deg, #ff3131, #ff914d, #ffdb58); color:white;">
+  <div class="container">
+    <h2 class="fw-bold">Why LEGO?</h2>
+    <p class="lead mt-3">Creativity • Fun • Learning • Imagination — All in one place!</p>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p class="mb-0">© 2025 LEGO WORLD • Designed for Learning & Creativity</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

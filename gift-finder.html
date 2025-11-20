@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta viewport="width=device-width, initial-scale=1.0">
+    <title>LEGO Gift Finder</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-image: url("https://images.unsplash.com/photo-1672567590318-69ffc45ef197?q=80&w=687&auto=format&fit=crop");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white;
+            text-shadow: 1px 1px 4px black;
+        }
+        .overlay { background: rgba(0,0,0,0.55); padding: 30px; border-radius: 12px; }
+        .card { border-radius: 15px; overflow: hidden; }
+        .card img { height: 170px; object-fit: cover; }
+        .navbar-brand { font-weight: bold; font-size: 1.4rem; color: yellow !important; text-shadow: 1px 1px 3px black; }
+        a.nav-link { color: white !important; }
+        a.nav-link:hover { color: yellow !important; }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+    <a class="navbar-brand fw-bold text-warning" href="index.html">LEGO WORLD</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="new-arrivals.html">New Arrivals</a></li>
+            <li class="nav-item"><a class="nav-link" href="interest.html">Interest</a></li>
+            <li class="nav-item"><a class="nav-link" href="theme.html">Theme</a></li>
+            <li class="nav-item"><a class="nav-link active" href="gift-finder.html">Gift Finder</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="overlay">
+
+        <h1 class="text-center mb-4 fw-bold">Find the Perfect LEGO Gift!</h1>
+        <p class="text-center mb-5">Choose age, theme, and price range to discover the best LEGO sets for every fan.</p>
+
+        <form>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <label class="form-label">Age Range</label>
+                    <select class="form-select">
+                        <option>Select age</option>
+                        <option>4 - 6 years</option>
+                        <option>7 - 9 years</option>
+                        <option>10 - 12 years</option>
+                        <option>13+ years</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Theme</label>
+                    <select class="form-select">
+                        <option>Select theme</option>
+                        <option>City</option>
+                        <option>Ninjago</option>
+                        <option>Technic</option>
+                        <option>Star Wars</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Price Range</label>
+                    <select class="form-select">
+                        <option>Select price</option>
+                        <option>Under ₹1000</option>
+                        <option>₹1000 - ₹3000</option>
+                        <option>₹3000 - ₹7000</option>
+                        <option>₹7000+</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <button class="btn btn-warning px-4 fw-bold">Search Gifts</button>
+            </div>
+        </form>
+
+        <h2 class="text-center mt-5 mb-4">Suggested LEGO Gifts</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1681415886376-15d24afd70cb?q=80&w=687&auto=format&fit=crop" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LEGO City Car</h5>
+                        <p class="card-text">Perfect for kids aged 6+ who love vehicles!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1662213515192-929e3f6ac58f?q=80&w=880&auto=format&fit=crop" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LEGO Ninjago Dragon</h5>
+                        <p class="card-text">A fun build for action-loving kids aged 8+!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1732539539294-4cc2f38fac9e?q=80&w=687&auto=format&fit=crop" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">LEGO Technic Racer</h5>
+                        <p class="card-text">Great for 10+ builders who enjoy mechanics!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interest - LEGO World</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    /* ------------ HEADER BACKGROUND IMAGE ------------ */
+    .interest-header {
+      background: url('https://images.unsplash.com/photo-1616429777191-cc11a3c8bb2a?q=80&w=687&auto=format&fit=crop') 
+                  center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Dark overlay */
+    .interest-header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.55);
+    }
+
+    /* Header text */
+    .header-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      animation: slideDown 1.2s ease-out;
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ------------ CARD IMAGE STYLING ------------ */
+    .interest-img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-bottom: 4px solid #ffc400;
+    }
+
+    .interest-card {
+      transition: 0.3s;
+      border: 3px solid #ffc400;
+    }
+
+    .interest-card:hover {
+      transform: scale(1.05);
+      border-color: #ff3b3b;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* LEGO-style button */
+    .btn-primary {
+      background-color: #ffcf00 !important;
+      border: 3px solid black !important;
+      color: black !important;
+      font-weight: bold;
+    }
+
+    .btn-primary:hover {
+      background-color: #ff3b3b !important;
+      color: white !important;
+      transform: scale(1.05);
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <a class="navbar-brand fw-bold text-warning" href="index.html">LEGO WORLD</a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="new-arrivals.html">New Arrivals</a></li>
+      <li class="nav-item"><a class="nav-link" href="interest.html">Interest</a></li>
+      <li class="nav-item"><a class="nav-link" href="theme.html">Theme</a></li>
+      <li class="nav-item"><a class="nav-link" href="gift-finder.html">Gift Finder</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- HEADER SECTION WITH BACKGROUND IMAGE -->
+  <header class="interest-header">
+    <div class="header-content">
+      <h1 class="fw-bold display-5">Find LEGO Sets Based on Your Interest</h1>
+      <p class="lead mt-3 fs-4">Choose what you love – cars, space, animals, robots & more!</p>
+    </div>
+  </header>
+
+
+  <!-- INTERESTS SECTION -->
+  <section class="container py-5">
+    <div class="row g-4">
+
+      <!-- 1. Cars & Vehicles -->
+     <!-- 1. Cars & Vehicles -->
+<div class="col-md-4">
+  <div class="card interest-card">
+    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=600" class="interest-img" alt="Cars & Vehicles">
+    <div class="card-body text-center">
+      <h5 class="card-title fw-bold">Cars & Vehicles</h5>
+      <p class="card-text">Speed, racing, trucks, supercars and more.</p>
+      <a href="cars.html" class="btn btn-primary w-100">Explore</a>
+    </div>
+  </div>
+</div>
+
+      <!-- 2. Space & Galaxy -->
+      <div class="col-md-4">
+        <div class="card shadow-lg interest-card">
+          <img src="https://images.unsplash.com/photo-1638437447609-7c38419e6298?q=80&w=1170&auto=format&fit=crop" class="interest-img" alt="Space" />
+          <div class="card-body text-center">
+            <h4 class="fw-bold">Space & Galaxy</h4>
+            <p>Build rockets, planets & space missions with LEGO.</p>
+            <a href="theme.html" class="btn btn-primary w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Robots & Tech -->
+      <div class="col-md-4">
+        <div class="card shadow-lg interest-card">
+          <img src="https://images.unsplash.com/photo-1650131762932-3e4bac4dc8eb?q=80&w=1331&auto=format&fit=crop" class="interest-img" alt="Robots" />
+          <div class="card-body text-center">
+            <h4 class="fw-bold">Robots & Tech</h4>
+            <p>Enjoy futuristic builds? LEGO robots are perfect for you.</p>
+            <a href="theme.html" class="btn btn-primary w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Animals & Nature -->
+      <div class="col-md-4">
+        <div class="card shadow-lg interest-card">
+          <img src="https://images.unsplash.com/photo-1591118731137-c01afa405891?q=80&w=687&auto=format&fit=crop" class="interest-img" alt="Animals" />
+          <div class="card-body text-center">
+            <h4 class="fw-bold">Animals & Nature</h4>
+            <p>Build jungles, animals, dinosaurs & more!</p>
+            <a href="theme.html" class="btn btn-primary w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. City & Buildings -->
+      <div class="col-md-4">
+        <div class="card shadow-lg interest-card">
+          <img src="https://images.unsplash.com/photo-1734238728298-679dfdb17f86?q=80&w=687&auto=format&fit=crop" class="interest-img" alt="City" />
+          <div class="card-body text-center">
+            <h4 class="fw-bold">City & Buildings</h4>
+            <p>Create huge LEGO cities with creative building sets.</p>
+            <a href="theme.html" class="btn btn-primary w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Adventure World -->
+      <div class="col-md-4">
+        <div class="card shadow-lg interest-card">
+          <img src="https://images.unsplash.com/photo-1704613269529-6bf0fbaa3758?q=80&w=1170&auto=format&fit=crop" class="interest-img" alt="Adventure" />
+          <div class="card-body text-center">
+            <h4 class="fw-bold">Adventure World</h4>
+            <p>Go on missions, quests & heroic LEGO adventures.</p>
+            <a href="theme.html" class="btn btn-primary w-100">Explore</a>
+          </div>
+        </div>
+      </div>
+
+          </div> <!-- row -->
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
